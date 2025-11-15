@@ -1,0 +1,38 @@
+{
+  "name": "ai-agents-swarm",
+  "version": "1.0.0",
+  "description": "AI Agents Swarm using Claude Agent SDK with E2B and Cloudflare sandboxes",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest",
+    "deploy:cloudflare": "wrangler deploy",
+    "dev:cloudflare": "wrangler dev"
+  },
+  "keywords": [
+    "claude",
+    "ai-agents",
+    "swarm",
+    "e2b",
+    "cloudflare",
+    "sandbox"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "@cloudflare/workers-types": "^4.20250114.0",
+    "@e2b/code-interpreter": "^1.0.5",
+    "hono": "^4.10.2",
+    "wrangler": "^4.45.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.5.2",
+    "vitest": "^3.2.0"
+  }
+}
